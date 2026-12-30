@@ -1,0 +1,27 @@
+name: Suggest a feature
+description: Something you’d like PaddockStudio to do, or a logger or camera it should support.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What would you like to do?
+      description: Tell us what you’re trying to do, and not only the feature. It helps us find the best way to do it.
+      placeholder: After a session, I want to see which corner I lose the most time in.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today?
+      description: Another app, a spreadsheet, or not at all?
+  - type: input
+    id: gear
+    attributes:
+      label: Logger, camera or car
+      description: If it matters for this idea.
+      placeholder: AiM Solo 2 DL
+  - type: markdown
+    attributes:
+      value: |
+        **For a new logger, a sample file helps the most.** Everything here is public, and logs show where you drove and when, so only attach one you’re happy to share.
